@@ -10,9 +10,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- Fin Google Tag Manager -->
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SanteDesMuqueuses.fr - Guide scientifique & solutions naturelles</title>
+  <title>SanteDesMuqueuses.fr – Guide scientifique & solutions naturelles</title>
   <meta name="description" content="Comprendre et réparer les muqueuses naturellement. Sécheresse oculaire, intime, nasale, digestive : causes, protocoles validés, solutions naturelles sourcées." />
-  <meta property="og:title" content="SanteDesMuqueuses.fr - Guide scientifique & solutions naturelles" />
+  <meta property="og:title" content="SanteDesMuqueuses.fr – Guide scientifique & solutions naturelles" />
   <meta property="og:description" content="Comprendre et réparer les muqueuses naturellement. Causes, protocoles validés, solutions sourcées." />
   <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com/" />
@@ -52,22 +52,22 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 .header-inner{
     display:flex;
     align-items:center;
-    height:84px;
+    height:90px; /* ↑ on augmente un peu la hauteur du header */
     gap:0;
 }
 
 .header-brand{
     display:flex;
     align-items:center;
-    gap:14px;
+    gap:18px;
     flex-shrink:0;
-    padding-right:28px;
+    padding-right:40px;
     border-right:1px solid var(--rule);
 }
 
-/* Logo du header */
+/* ✅ LOGO PLUS GRAND */
 .header-brand img{
-    height:78px;
+    height:170px;
     width:auto;
 }
 
@@ -78,8 +78,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 }
 
 .header-brand-fallback svg{
-    height:56px;
-    width:56px;
+    height:100px;
+    width:100px;
 }
 
 .brand-text{line-height:1.2;}
@@ -104,7 +104,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     display:flex;
     align-items:center;
     gap:2px;
-    padding-left:24px;
+    padding-left:32px;
     flex:1;
 }
 
@@ -239,7 +239,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .sp.s5:hover{background:#5B4FA0;color:var(--white);}
 
     /* GUIDE CARDS */
-    .guides-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+    .guides-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
     .gc{background:var(--white);border:1px solid var(--rule);border-radius:var(--r-lg);overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s,transform .15s;}
     .gc:hover{box-shadow:0 8px 32px rgba(44,110,158,.11);transform:translateY(-2px);}
     .gc-top{padding:20px 20px 0;display:flex;align-items:flex-start;gap:12px;}
@@ -299,7 +299,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .nl-reassure svg{color:var(--green-mid);}
 
     /* TÉMOIGNAGES */
-    .tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+    .tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
     .tcard{background:var(--white);border:1px solid var(--rule);border-radius:var(--r-lg);padding:22px;}
     .tstars{color:var(--amber);font-size:.93rem;letter-spacing:2px;margin-bottom:13px;}
     .ttext{font-family:var(--serif);font-style:italic;font-size:.95rem;color:var(--text);line-height:1.7;margin-bottom:16px;}
@@ -337,131 +337,31 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       .trust-inner{flex-direction:column;gap:6px;}
       .ti+.ti{border-left:none;padding-left:0;border-top:1px solid rgba(255,255,255,.12);padding-top:6px;}
     }
-
-    /* AJUSTEMENTS CIBLES : LOGO, NAVIGATION ET VRAI RESPONSIVE */
-    html { scroll-padding-top: 100px; }
-    .wrap { width:100%; }
-    .header-inner { min-height:80px; height:auto; padding-top:12px; padding-bottom:12px; gap:clamp(12px,1.7vw,24px); position:relative; }
-    .header-brand { min-width:0; max-width:235px; padding-right:clamp(12px,1.6vw,24px); }
-    .header-brand img { display:block; height:56px; width:auto; max-width:210px; object-fit:contain; }
-    .header-brand-fallback { min-width:0; }
-    .header-brand-fallback svg { width:44px; height:44px; flex-shrink:0; }
-    .header-nav { min-width:0; padding-left:0; gap:1px; justify-content:center; }
-    .nav-item { font-size:.79rem; padding:9px 7px; gap:4px; }
-    .header-search { flex:0 1 170px; min-width:128px; margin-left:0; padding:8px 12px; }
-    .header-search input { width:100%; min-width:0; }
-    .mobile-nav-toggle { display:none; }
-    .mobile-nav[hidden] { display:none !important; }
-    .mobile-nav { display:none; }
-    .hero-inner > *, .mission-layout > *, .nl-layout > *, .gc-meta, .stxt { min-width:0; }
-    .hero-inner { grid-template-columns:minmax(0,1fr) minmax(280px,370px); gap:clamp(24px,4vw,60px); }
-    .mission-layout { grid-template-columns:minmax(0,1fr) minmax(290px,400px); gap:clamp(24px,4vw,72px); }
-    .nl-layout { grid-template-columns:minmax(0,1fr) minmax(300px,440px); gap:clamp(24px,4vw,60px); }
-    .guides-grid,.cluster-grid,.tgrid { grid-template-columns:repeat(3,minmax(0,1fr)); }
-    .silo-toggle { min-width:0; }
-    .snum,.schev { flex-shrink:0; }
-    .stxt { flex:1 1 0; }
-    .stitle,.ssub { overflow-wrap:anywhere; }
-    @media (max-width:1120px) {
-      .header-nav { gap:0; }
-      .nav-item { font-size:.75rem; padding:8px 5px; }
-      .header-brand img { max-width:175px; height:54px; }
-      .header-brand { padding-right:14px; }
-      .header-search { flex-basis:145px; }
-    }
-    @media (max-width:960px) {
-      html { scroll-padding-top:100px; }
-      .header-inner { min-height:76px; flex-wrap:wrap; gap:12px; }
-      .header-brand { border-right:0; padding-right:0; max-width:calc(100% - 72px); margin-right:auto; }
-      .header-brand img { height:53px; max-width:min(240px,64vw); }
-      .header-nav { display:none; }
-      .mobile-nav-toggle { display:flex; width:44px; height:44px; flex:0 0 44px; justify-content:center; align-items:center; flex-direction:column; gap:5px; background:white; border:1px solid var(--blue-line); border-radius:7px; cursor:pointer; }
-      .mobile-nav-toggle span { height:2px; width:20px; border-radius:2px; background:var(--blue); transition:transform .2s,opacity .2s; }
-      .mobile-nav-toggle[aria-expanded="true"] span:nth-child(1) { transform:translateY(7px) rotate(45deg); }
-      .mobile-nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity:0; }
-      .mobile-nav-toggle[aria-expanded="true"] span:nth-child(3) { transform:translateY(-7px) rotate(-45deg); }
-      .mobile-nav { display:grid; order:3; flex:1 0 100%; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; border-top:1px solid var(--rule); padding:12px 0 4px; }
-      .mobile-nav a { display:block; padding:12px; font-size:.88rem; color:var(--text-mid); border-radius:6px; background:var(--bg); }
-      .mobile-nav a:hover,.mobile-nav a:focus-visible { background:var(--blue-pale); color:var(--blue); }
-      .header-search { order:2; flex:1 0 100%; margin-left:0; }
-      .header-search input { min-height:26px; font-size:16px; }
-      .hero-inner,.mission-layout,.nl-layout { grid-template-columns:minmax(0,1fr); gap:32px; }
-      .hero-panel { display:block; }
-      .guides-grid,.tgrid,.cluster-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
-      .hero-inner { max-width:750px; }
-      #hero { padding:54px 28px; }
-    }
-    @media (max-width:600px) {
-      html { scroll-padding-top:120px; }
-      .wrap { padding-left:18px; padding-right:18px; }
-      .header-inner { padding-top:9px; padding-bottom:9px; }
-      .header-brand img { height:46px; max-width:min(205px,67vw); }
-      .header-brand-fallback svg { width:38px; height:38px; }
-      .brand-name { font-size:1rem; }
-      .brand-baseline { font-size:.57rem; line-height:1.25; }
-      .mobile-nav { grid-template-columns:minmax(0,1fr); }
-      .mobile-nav a { padding:10px 12px; }
-      #hero { padding:42px 18px 46px; }
-      .hero h1 { font-size:clamp(1.85rem,7.4vw,2.55rem); }
-      .hero-lead { font-size:.96rem; margin-bottom:24px; }
-      .hero-ctas { gap:9px; margin-bottom:25px; }
-      .hero-ctas a { justify-content:center; flex:1 1 190px; }
-      .hero-panel { display:block; }
-      .hero-chips { gap:6px; }
-      .chip { font-size:.76rem; }
-      #trust-bar { padding:13px 18px; }
-      .trust-inner { align-items:stretch; gap:0; }
-      .ti { padding:9px 0; }
-      .ti+.ti { border-left:0; padding-left:0; border-top:1px solid rgba(255,255,255,.15); }
-      .sec,.sec-alt { padding:48px 0; }
-      .sh2 { font-size:clamp(1.45rem,6vw,1.95rem); }
-      .sdesc { margin-bottom:27px; }
-      .silo-toggle { padding:15px 12px; gap:9px; flex-wrap:wrap; }
-      .stitle { font-size:.94rem; }
-      .ssub { font-size:.77rem; line-height:1.4; }
-      .scount { order:4; margin:0 0 0 39px; }
-      .sbody { padding:14px 12px 18px; }
-      .sp { font-size:.77rem; }
-      .guides-grid,.tgrid,.cluster-grid { grid-template-columns:minmax(0,1fr); }
-      .gc-top { padding:18px 16px 0; }
-      .gc-body { padding:11px 16px; }
-      .gc-foot { padding:12px 16px 17px; gap:12px; }
-      .mission-quote { font-size:1.05rem; }
-      #newsletter { padding:52px 18px; }
-      .nl-body { padding:18px; }
-      .footer-inner { align-items:flex-start; }
-      #site-footer { padding:22px 18px; }
-    }
-    @media (max-width:360px) {
-      .header-brand img { max-width:185px; }
-      .mobile-nav-toggle { width:40px; flex-basis:40px; }
-      .scount { margin-left:0; }
-      .hero-ctas a { flex-basis:100%; }
-    }
-    /* LOGO SANTE DES MUQUEUSES : taille prioritaire, sans compression */
-    .header-inner { min-height:124px; }
-    .header-brand { flex:0 0 auto; max-width:none; padding-right:20px; }
-    .header-brand img { height:108px; width:auto; max-width:320px; max-height:none; object-fit:contain; }
-    @media (max-width:1120px) and (min-width:961px) {
-      .header-inner { min-height:110px; }
-      .header-brand img { height:92px; max-width:270px; }
-    }
-    @media (max-width:960px) {
-      .header-inner { min-height:110px; }
-      .header-brand { max-width:calc(100% - 64px); padding-right:0; }
-      .header-brand img { height:90px; max-width:min(320px,calc(100vw - 110px)); }
-    }
-    @media (max-width:600px) {
-      .header-inner { min-height:100px; }
-      .header-brand img { height:82px; max-width:min(285px,calc(100vw - 100px)); }
-    }
-    @media (max-width:360px) {
-      .header-brand img { height:74px; max-width:calc(100vw - 94px); }
-    }
-    @media (prefers-reduced-motion:reduce) {
-      *,*::before,*::after { animation-duration:.01ms !important; transition-duration:.01ms !important; }
-    }
   </style>
+
+<style>
+.sdm-picks{padding-block:46px 58px;background:white}
+.sdm-picks .kicker{color:var(--green)}
+.sdm-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:32px}
+.sdm-head small,.sdm-note{color:var(--text-mid);font-size:.84rem}
+.sdm-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 26px}
+.sdm-item{display:flex;flex-direction:column;align-items:start;gap:9px}
+.sdm-photo{position:relative;width:100%;aspect-ratio:1.55;border-radius:15px;background:linear-gradient(130deg,#ffffff70,transparent),var(--tint);margin-bottom:5px}
+.sdm-photo img{width:100%;height:100%;position:absolute;object-fit:contain;inset:0;border-radius:inherit}
+.sdm-photo span{position:absolute;right:13px;top:8px;color:#56626a;font-size:.81rem}
+.sdm-item h3,.sdm-panel h4{font:700 1.21rem/1.3 var(--serif)}
+.sdm-item p,.sdm-panel p{font-size:.94rem;color:var(--text-mid);line-height:1.56;margin-bottom:10px}
+.sdm-item button,.sdm-panel a{font:600 .94rem var(--sans);color:var(--blue);background:none;border:none;cursor:pointer;margin-top:auto;text-decoration:underline;text-underline-offset:4px;padding:6px 0}
+.sdm-item button:after{content:"⌄";display:inline-block;margin-left:9px}
+.sdm-item button[aria-expanded=true]:after{transform:rotate(180deg)}
+.sdm-panel{grid-column:1/-1;background:var(--bg);border:1px solid var(--rule);border-radius:14px;padding:clamp(18px,3vw,34px)}
+.sdm-panel>*{max-width:760px;margin-inline:auto}
+.sdm-panel h4{margin-bottom:16px}
+.sdm-panel div{border-top:1px solid var(--rule);padding-top:15px;margin-top:18px}
+.sdm-note{padding-block:24px}
+@media(max-width:980px){.sdm-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.sdm-grid{grid-template-columns:1fr;gap:24px}.sdm-picks{padding-inline:0}.sdm-head{margin-bottom:18px}}
+</style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -505,15 +405,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
         Solutions naturelles
       </a>
-    </nav>
-    <button class="mobile-nav-toggle" type="button" aria-label="Ouvrir la navigation" aria-controls="site-mobile-menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-    <nav class="mobile-nav" id="site-mobile-menu" aria-label="Navigation mobile" hidden>
-      <a href="https://www.santedesmuqueuses.fr/#silos">Muqueuses</a>
-      <a href="https://www.santedesmuqueuses.fr/#silos">Zones du corps</a>
-      <a href="https://www.santedesmuqueuses.fr/#silos">Causes &amp; Symptômes</a>
-      <a href="https://www.santedesmuqueuses.fr/#silos">Solutions naturelles</a>
     </nav>
     <div class="header-search" role="search">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
@@ -773,6 +664,75 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <hr class="sep" />
 
+<section class="sec-alt sdm-picks" aria-labelledby="sdm-title"><div class="wrap">
+<p class="kicker"><span class="kl g"></span><span aria-hidden="true">♡</span> Notre sélection</p>
+<div class="sdm-head"><h2 class="sh2" id="sdm-title">Les coups de cœur de la rédaction</h2><small>Contenus sponsorisés</small></div>
+<div class="sdm-grid">
+<article class="sdm-item">
+<div class="sdm-photo" style="--tint:#fce5de"><img src="ad1.png" alt="" loading="lazy" onerror="this.hidden=true;this.style.display='none'"><span>01</span></div>
+<h3 id="pick1">Membrasin®</h3><p>L’huile d’argousier SBA24® dans les capsules et la crème intime.</p>
+<button type="button" aria-expanded="false" aria-controls="story1" aria-describedby="pick1">Lire</button>
+</article>
+<div class="sdm-panel" id="story1" role="region" aria-labelledby="pick1" hidden><h4>Membrasin®, de la capsule au soin local</h4><p>Que désigne la mention SBA24® sur les emballages de Membrasin® ? Il s’agit d’une huile d’argousier standardisée qui a fait l’objet d’études cliniques. On la retrouve dans les deux formules en capsules de la gamme ainsi que dans la crème intime.</p><p>Les premières capsules associent des acides gras oméga-3, 6, 7 et 9, du bêta-carotène et de la vitamine E. La formule Vision contient également de la lutéine et de la zéaxanthine. Pour connaître les apports journaliers de chaque complément alimentaire, il convient de consulter le tableau nutritionnel figurant sur son emballage.</p><p>La gamme comprend aussi deux dispositifs médicaux à usage local. La crème Vaginal Vitality Cream, sans hormones ni parfum, contient 3 % de SBA24®, du hyaluronate de sodium et de l’acide lactique. Elle est destinée à la sécheresse vulvo-vaginale.</p><p>Le spray Vision Vitality Spray s’applique sur les paupières fermées. Sa microémulsion associe de l’huile de graines d’argousier et du hyaluronate de sodium. Elle ne contient ni alcool ni conservateur.</p><p>Les précautions d’emploi varient selon le produit. Avant toute utilisation, lisez la notice et demandez conseil à votre pharmacien.</p><div><a href="https://www.membrasin.fr/" target="_blank" rel="sponsored noopener noreferrer">Voir le site <span aria-hidden="true">↗</span></a></div></div>
+<article class="sdm-item">
+<div class="sdm-photo" style="--tint:#dceefa"><img src="ad2.png" alt="" loading="lazy" onerror="this.hidden=true;this.style.display='none'"><span>02</span></div>
+<h3 id="pick2">Confort oculaire</h3><p>Gouttes, gels et sprays pour les yeux secs.</p>
+<button type="button" aria-expanded="false" aria-controls="story2" aria-describedby="pick2">Lire</button>
+</article>
+<div class="sdm-panel" id="story2" role="region" aria-labelledby="pick2" hidden><!-- Insérer ici la fiche de 180 mots et le lien du partenaire 2. --><p>La sélection de la rédaction pour cette rubrique sera publiée prochainement.</p></div>
+<article class="sdm-item">
+<div class="sdm-photo" style="--tint:#e2f1e2"><img src="ad3.png" alt="" loading="lazy" onerror="this.hidden=true;this.style.display='none'"><span>03</span></div>
+<h3 id="pick3">Hydratation intime</h3><p>Les différentes présentations des soins hydratants intimes.</p>
+<button type="button" aria-expanded="false" aria-controls="story3" aria-describedby="pick3">Lire</button>
+</article>
+<div class="sdm-panel" id="story3" role="region" aria-labelledby="pick3" hidden><!-- Insérer ici la fiche de 180 mots et le lien du partenaire 3. --><p>La sélection de la rédaction pour cette rubrique sera publiée prochainement.</p></div>
+<article class="sdm-item">
+<div class="sdm-photo" style="--tint:#eee5fa"><img src="ad4.png" alt="" loading="lazy" onerror="this.hidden=true;this.style.display='none'"><span>04</span></div>
+<h3 id="pick4">Hygiène buccale</h3><p>Les gels et les bains de bouche sans alcool.</p>
+<button type="button" aria-expanded="false" aria-controls="story4" aria-describedby="pick4">Lire</button>
+</article>
+<div class="sdm-panel" id="story4" role="region" aria-labelledby="pick4" hidden><!-- Insérer ici la fiche de 180 mots et le lien du partenaire 4. --><p>La sélection de la rédaction pour cette rubrique sera publiée prochainement.</p></div>
+<article class="sdm-item">
+<div class="sdm-photo" style="--tint:#dcf3f0"><img src="ad5.png" alt="" loading="lazy" onerror="this.hidden=true;this.style.display='none'"><span>05</span></div>
+<h3 id="pick5">Soin nasal</h3><p>Les solutions de lavage et les sprays nasaux.</p>
+<button type="button" aria-expanded="false" aria-controls="story5" aria-describedby="pick5">Lire</button>
+</article>
+<div class="sdm-panel" id="story5" role="region" aria-labelledby="pick5" hidden><!-- Insérer ici la fiche de 180 mots et le lien du partenaire 5. --><p>La sélection de la rédaction pour cette rubrique sera publiée prochainement.</p></div>
+<article class="sdm-item">
+<div class="sdm-photo" style="--tint:#fff1d7"><img src="ad6.png" alt="" loading="lazy" onerror="this.hidden=true;this.style.display='none'"><span>06</span></div>
+<h3 id="pick6">Confort digestif</h3><p>La composition et les formats des compléments alimentaires.</p>
+<button type="button" aria-expanded="false" aria-controls="story6" aria-describedby="pick6">Lire</button>
+</article>
+<div class="sdm-panel" id="story6" role="region" aria-labelledby="pick6" hidden><!-- Insérer ici la fiche de 180 mots et le lien du partenaire 6. --><p>La sélection de la rédaction pour cette rubrique sera publiée prochainement.</p></div>
+<article class="sdm-item">
+<div class="sdm-photo" style="--tint:#fbe3ed"><img src="ad7.png" alt="" loading="lazy" onerror="this.hidden=true;this.style.display='none'"><span>07</span></div>
+<h3 id="pick7">Soin des lèvres</h3><p>Les baumes et les sticks pour les lèvres sèches.</p>
+<button type="button" aria-expanded="false" aria-controls="story7" aria-describedby="pick7">Lire</button>
+</article>
+<div class="sdm-panel" id="story7" role="region" aria-labelledby="pick7" hidden><!-- Insérer ici la fiche de 180 mots et le lien du partenaire 7. --><p>La sélection de la rédaction pour cette rubrique sera publiée prochainement.</p></div>
+<article class="sdm-item">
+<div class="sdm-photo" style="--tint:#e1e9fc"><img src="ad8.png" alt="" loading="lazy" onerror="this.hidden=true;this.style.display='none'"><span>08</span></div>
+<h3 id="pick8">Hygiène des paupières</h3><p>Les compresses et les lotions pour les paupières.</p>
+<button type="button" aria-expanded="false" aria-controls="story8" aria-describedby="pick8">Lire</button>
+</article>
+<div class="sdm-panel" id="story8" role="region" aria-labelledby="pick8" hidden><!-- Insérer ici la fiche de 180 mots et le lien du partenaire 8. --><p>La sélection de la rédaction pour cette rubrique sera publiée prochainement.</p></div></div></div></section>
+<script>
+document.querySelectorAll('.sdm-item button').forEach(button=>{
+ button.addEventListener('click',()=>{
+ const panel=document.getElementById(button.getAttribute('aria-controls'));
+ const open=panel.hidden;
+ document.querySelectorAll('.sdm-item button').forEach(b=>{
+ b.setAttribute('aria-expanded','false'); b.textContent='Lire';
+ document.getElementById(b.getAttribute('aria-controls')).hidden=true;
+ });
+ if(open){
+ button.setAttribute('aria-expanded','true');button.textContent='Refermer';panel.hidden=false;
+ if(panel.getBoundingClientRect().bottom>innerHeight)panel.scrollIntoView({block:'nearest'});
+ }
+ });
+});
+</script>
+<hr class="sep">
 <!-- CLUSTERS SEO -->
 <section class="sec" aria-labelledby="clusters-h2">
   <div class="wrap">
@@ -925,6 +885,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <!-- FOOTER -->
+<aside class="wrap sdm-note" aria-label="Informations sur les dispositifs médicaux"><strong>Membrasin® Vaginal Vitality Cream et Membrasin® Vision Vitality Spray</strong> sont des dispositifs médicaux de classe IIb. Le fabricant est Aromtech Oy, Finlande. L’organisme notifié est Eurofins Electric &amp; Electronics Finland Oy (0537). Ces dispositifs ne sont pas remboursés par l’Assurance Maladie. Lire attentivement les notices.</aside>
 <footer id="site-footer">
   <div class="footer-inner">
     <p class="footer-copy">© SanteDesMuqueuses.fr 2026</p>
@@ -947,23 +908,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       if(!open){row.classList.add('open');this.setAttribute('aria-expanded','true');}
     });
   });
-</script>
-<script>
-(function(){
-  var toggle=document.querySelector('.mobile-nav-toggle');
-  var menu=document.getElementById('site-mobile-menu');
-  if(!toggle||!menu)return;
-  function close(){menu.hidden=true;toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label','Ouvrir la navigation');}
-  toggle.addEventListener('click',function(){
-    var opening=menu.hidden;
-    menu.hidden=!opening;
-    toggle.setAttribute('aria-expanded',String(opening));
-    toggle.setAttribute('aria-label',opening?'Fermer la navigation':'Ouvrir la navigation');
-  });
-  menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',close);});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
-  window.addEventListener('resize',function(){if(window.innerWidth>960)close();});
-})();
 </script>
 </body>
 </html>
